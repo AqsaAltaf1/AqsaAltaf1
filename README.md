@@ -14,7 +14,14 @@
 
 <div align="center">
 
-<img src="assets/contents.svg" width="100%" alt="In this issue: LumaEHR (healthcare SaaS), Visume (AI hiring), Fanbase Collective (AI personalization), LeafLink to HubSpot (API automation), Deply (product passports), Diego Coaching (EdTech)"/>
+<img src="assets/work-header.svg" width="100%" alt="In this issue: selected work"/>
+
+<a href="https://aqsaaltaf.vercel.app/lumaehr.html"><img src="assets/work-lumaehr.svg" width="100%" alt="LumaEHR: healthcare SaaS to run a whole clinic in one place"/></a>
+
+<a href="https://aqsaaltaf.vercel.app/leaflink-hubspot.html"><img src="assets/work-leaflink.svg" width="49%" alt="LeafLink to HubSpot: API automation"/></a>
+<a href="https://aqsaaltaf.vercel.app/ai-receipt-automation.html"><img src="assets/work-receipts.svg" width="49%" alt="AI Receipt Automation with Gemini and Google Drive"/></a>
+<a href="https://aqsaaltaf.vercel.app/phantomlabs.html"><img src="assets/work-phantom.svg" width="49%" alt="Phantom Labs: production ERP"/></a>
+<a href="https://aqsaaltaf.vercel.app/visume.html"><img src="assets/work-visume.svg" width="49%" alt="Visume: AI hiring platform"/></a>
 
 <img src="assets/feature.svg" width="100%" alt="Feature: 60%+ of manual operations automated with event-driven workflows on Pipedream and Zapier"/>
 
